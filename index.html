@@ -187,7 +187,7 @@
         <div class="install-card">
           <ol class="steps big-steps">
             <li><b>Télécharge l'installateur</b> (<span class="js-size">58 Mo</span>).</li>
-            <li><b>Ouvre-le.</b> Si Windows affiche un avertissement bleu, suis le guide juste à côté.</li>
+            <li><b>Ouvre-le.</b> Si Windows affiche un avertissement bleu, suis le guide juste à côté. Sous Windows 11, s'il bloque sans te laisser le choix, lis le guide plus bas.</li>
             <li><b>C'est prêt.</b> SpamDrafter s'ouvre et se met à jour tout seul à chaque nouvelle version.</li>
           </ol>
           <a class="btn btn-primary btn-big js-download" href="https://github.com/RoiYanou/SpamDrafter/releases/latest/download/SpamDrafter-win-Setup.exe">
@@ -223,6 +223,30 @@
             </div>
           </div>
           <p class="small">Ton antivirus bloque le fichier ? Vérifie que tu l'as bien téléchargé depuis ce site ou depuis la page GitHub, puis autorise-le dans ton antivirus.</p>
+        </div>
+      </div>
+
+      <div class="sac" id="windows-11">
+        <div class="sac-text">
+          <h3><span class="sac-tag">Windows 11</span> « Le contrôle intelligent des applications a bloqué… » ?</h3>
+          <p><b>Pourquoi ?</b> Sur certains PC Windows 11, surtout ceux installés récemment, le <b>contrôle intelligent des applications</b> est activé. Il bloque toute application qui n'a pas de signature payante et que Microsoft ne connaît pas encore, <b>sans bouton « Exécuter quand même »</b>. SpamDrafter, gratuit et non signé, est donc bloqué, comme beaucoup de petits logiciels. Pour l'installer, il faut désactiver ce contrôle.</p>
+          <ol class="steps sac-steps">
+            <li>Appuie sur la touche <b>Windows</b>, tape <b>Sécurité Windows</b> et ouvre l'application.</li>
+            <li>Va dans <b>Contrôle des applications et du navigateur</b>.</li>
+            <li>Clique sur <b>Paramètres du contrôle intelligent des applications</b>.</li>
+            <li>Choisis <b>Désactivé</b>, puis relance l'installateur de SpamDrafter (et suis le guide bleu ci-dessus si Windows l'affiche).</li>
+          </ol>
+          <p class="small"><b>Bon à savoir :</b> l'antivirus Microsoft Defender et le filtre SmartScreen restent actifs, ton ordinateur reste protégé. Selon ta version de Windows, réactiver ce contrôle plus tard peut demander de réinstaller Windows. Si tu vois seulement l'avertissement bleu habituel, tu n'as pas besoin de cette étape.</p>
+        </div>
+        <div class="sac-window" aria-hidden="true">
+          <div class="sac-bar"><span class="sac-shield"></span>Sécurité Windows</div>
+          <div class="sac-body">
+            <div class="sac-title">Contrôle intelligent des applications</div>
+            <div class="sac-desc">Bloque les applications non fiables ou potentiellement indésirables.</div>
+            <div class="sac-option"><span class="sac-radio"></span>Activé</div>
+            <div class="sac-option"><span class="sac-radio"></span>Évaluation</div>
+            <div class="sac-option sac-chosen pulse"><span class="sac-radio on"></span>Désactivé</div>
+          </div>
         </div>
       </div>
     </section>
