@@ -280,3 +280,7 @@ dialog#lightbox::backdrop { background: rgba(10, 4, 30, 0.86); backdrop-filter: 
 .sac-radio { width: 16px; height: 16px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.75); box-sizing: border-box; }
 .sac-radio.on { border: 5px solid #4CC2FF; }
 @media (max-width: 900px) { .sac { grid-template-columns: 1fr; } }
+
+/* Section « Compte » : le texte sur les données, à droite des trois étapes. */
+#compte h3 { margin: 0 0 8px; font-family: "Fredoka", sans-serif; font-size: 1.3rem; color: #FFD84D; }
+#compte .split-text p { margin: 0 0 10px; color: var(--text-2); }
